@@ -7,7 +7,7 @@
     <img src="https://img.shields.io/badge/Project%20Repos-22-0D1629?style=flat-square&logo=github&logoColor=38BDF8&labelColor=090F1E" alt="22 Project Repositories" />
   </a>
   <img src="https://img.shields.io/badge/Focus-AI%20%7C%20Data%20Science%20%7C%20ML-0D1629?style=flat-square&labelColor=090F1E" alt="Focus: AI, Data Science and ML" />
-  <img src="https://img.shields.io/badge/Target-UK%20MSc%20%26%20Graduate%20Roles-0D1629?style=flat-square&labelColor=090F1E" alt="Open to UK MSc and Graduate Roles" />
+  <img src="https://img.shields.io/badge/Stack-Python%20%7C%20SQL%20%7C%20RAG%20%7C%20Power%20BI-0D1629?style=flat-square&labelColor=090F1E" alt="Core Stack: Python, SQL, RAG and Power BI" />
 </p>
 
 </div>
@@ -18,7 +18,7 @@
 
 I am a **Computer Science graduate** developing practical expertise across **Artificial Intelligence, Data Science, Machine Learning, Python development, and Data Analytics**. My recent work focuses on end-to-end **ETL data pipelines**, **retrieval-augmented AI applications**, **exploratory data analysis**, and **classical/deep learning studies**.
 
-I am seeking **UK Master's (MSc) opportunities** and **graduate-level technology roles** where I can strengthen my research foundations and contribute to reliable, data-driven software systems.
+I enjoy turning complex datasets and technical ideas into clean, practical, and well-documented software solutions, and I am always open to connecting on **Data Science, AI, Machine Learning, Python development, and Data Analytics** work.
 
 ## About Me
 
@@ -116,6 +116,6 @@ I am seeking **UK Master's (MSc) opportunities** and **graduate-level technology
   </a>
 </p>
 
-<sub>Open to conversations regarding <strong>UK MSc programmes, AI/Data Science research, and graduate software or data roles</strong>.</sub>
+<sub>Open to conversations regarding <strong>Data Science, Artificial Intelligence, Machine Learning, Python development, and Data Analytics</strong>.</sub>
 
 </div>
